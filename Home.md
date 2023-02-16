@@ -13,3 +13,7 @@ dependencyResolutionManagement {
 
 # build.gradle # 
 implementation 'com.github.iammert:ExpandableLayout:1.4.1'
+
+# src # 
+https://www.youtube.com/watch?v=CiPJocKuYC0&list=PLkBlWBganMbbCxM8XYH5f_oEmlCWyQ7p9&index=338
+
